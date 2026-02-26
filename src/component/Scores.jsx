@@ -1,3 +1,5 @@
+import Statistic from "./Statistic";
+
 function Scores ({courseName, courseResults}) {
 
     function getScoreClass(score) {
@@ -21,12 +23,12 @@ function Scores ({courseName, courseResults}) {
                 <tr>
                   <td>{student.firstName}</td>
                   <td>{student.lastName}</td>
-                  <td>{student.score}</td>
                   <td className={getScoreClass(student.score)}>{student.score}</td>
                 </tr> 
               ))}
             </tbody>
           </table> 
+          <Statistic courseResults={courseResults} />
         </div>
       </main>
     );

@@ -44,7 +44,7 @@ body {
 .scores-container {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1px;
+  gap: 10px;
   padding-top: 20px;
 }
 
@@ -108,4 +108,25 @@ body {
 
 .warning {
   color: var(--secondary-color);
+}
+
+.statistic {
+  display: flex;
+  justify-content: space-around;
+  border: 1px solid var(--main-color);
+  border-radius: 10px;
+  padding: 0.5rem;
+  margin-top: 0.5rem;
+  text-align: center;
+}
+
+.statistic p {
+  font-size: 0.6rem;
+  margin: 0;
+  color: var(--grey-color);
+}
+
+.statistic span {
+  font-size: 1.3rem;
+  color: var(--white-color);
 }
